@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="V-06_CompleteWheel" size="0.210000 0.296971" />
+    <ImageTarget name="vehicleoverview_target" size="0.185000 0.220884" />
+    <ImageTarget name="v-08_dashboard_target" size="0.185000 0.104990" />
+    <ImageTarget name="v-07_sportseat_target" size="0.185000 0.106004" />
+    <ImageTarget name="v-01_frontaxle_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-17_gearbox_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-16_flywheelandclutch_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-15_sparkplugs_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-14_injectors_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-13_radiator_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-12_intercooler_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-11_exhaustmanifold_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-10_turbochargers_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-09_connectingrods_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-08_pistons_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-07_fluidrailwithfittings_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-06_auxiliarypump_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-05_intakemanifold_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-04_crankshaft_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-03_cylinderheadandcamshafts_target" size="0.185000 0.104990" />
+    <ImageTarget name="m-02_engineblock_target" size="0.185000 0.106004" />
+    <ImageTarget name="m-01_engineandgearboxassembly_target" size="0.185000 0.104990" />
+  </Tracking>
+</QCARConfig>
